@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nabajit Saha | Premium Sketch Artist</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Background Glows -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress" id="scrollProgress"></div>
+    </div>
+
+    <!-- Noise Texture Overlay for artistic feel -->
+    <div class="noise-overlay"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">NS<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portraits">Portraits</a></li>
+                <li><a href="#sketches">Sketches</a></li>
+                <li><a href="#commissions">Commissions</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-bg parallax"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-right" data-aos-duration="1800">
+                <p class="subtitle"><span class="line"></span>Fine Art Portfolios</p>
+                <h1 class="artist-name">Nabajit<br><em>Saha</em></h1>
+                <p class="tagline">Capturing <em>raw emotions</em> through pencil & charcoal</p>
+                <div class="hero-buttons">
+                    <a href="#portraits" class="btn btn-primary"><span>Explore Gallery</span></a>
+                    <a href="#contact" class="btn btn-outline"><span>Get in Touch</span></a>
+                </div>
+            </div>
+            
+            <div class="hero-image" data-aos="fade-left" data-aos-duration="2000" data-aos-delay="300">
+                <div class="hero-img-wrapper glass-card">
+                    <img src="artist-portrait.jpeg" alt="Nabajit Saha at work">
+                    <div class="hero-img-overlay"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <p>Scroll Explore</p>
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- 2. About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image" data-aos="fade-right" data-aos-duration="1500">
+                    <div class="image-frame">
+                        <img src="artist-pic.jpeg" alt="Nabajit Saha Portrait">
+                    </div>
+                </div>
+                <div class="about-text" data-aos="fade-left" data-aos-duration="1500">
+                    <p class="section-subtitle-small">The Artist</p>
+                    <h2 class="section-title">The Mind Behind the <em>Pencil</em></h2>
+                    <div class="accent-line left-align"></div>
+                    <p class="lead-text">I am Nabajit Saha, a dedicated sketch artist and a dental student at Regional Dental College, Guwahati. I specialize in hyper-realistic portraits and emotionally driven charcoal pieces.</p>
+                    <p>Every stroke is an attempt to capture a fleeting moment, a hidden sorrow, or a spark of joy. I believe that true art lies not just in replicating what we see, but in making the viewer <em>feel</em> what the subject is experiencing. My journey is an endless pursuit of perfection in the interplay of light and shadow.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. The Soul in Portraits -->
+    <section id="portraits" class="section-padding dark-bg">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h2 class="section-title">The Soul in <em>Portraits</em></h2>
+                <div class="accent-line center-align"></div>
+                <p class="section-subtitle">"A face tells a thousand words, but the eyes reveal the soul." Through careful shading and intense observation, I seek to bring out the unspoken stories hidden within.</p>
+            </div>
+            
+            <div class="story-row">
+                <div class="story-img-wrapper" data-aos="fade-right" data-aos-duration="1200">
+                    <img src="portrait-1.jpg" alt="Masterpiece Portrait" class="gallery-item-trigger">
+                </div>
+                <div class="story-content" data-aos="fade-left" data-aos-duration="1200">
+                    <h3 class="story-title">The Depth of <em>Character</em></h3>
+                    <p class="story-desc">This piece stands as a cornerstone of my portfolio. The interplay of shadows and the raw, unyielding gaze command attention. It is an exploration into the profound complexity of the human spirit, rendered meticulously with charcoal and graphite.</p>
+                </div>
+            </div>
+
+            <div class="story-row reverse">
+                <div class="story-content" data-aos="fade-right" data-aos-duration="1200">
+                    <h3 class="story-title">A Gaze of <em>Resilience</em></h3>
+                    <p class="story-desc">Every line on a face is a map of where someone has been. In this portrait, the intense focus was placed on the lighting that grazes the skin, highlighting the texture of life itself. It’s not just a drawing; it’s a preservation of human dignity and strength.</p>
+                    <a href="#contact" class="btn btn-outline-small"><span>Commission a Portrait</span></a>
+                </div>
+                <div class="story-img-wrapper" data-aos="fade-left" data-aos-duration="1200">
+                    <img src="portrait-5.jpeg" alt="Featured Portrait" class="gallery-item-trigger">
+                </div>
+            </div>
+
+            <div class="story-gallery">
+                <div class="story-gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="portrait-2.jpeg" alt="Portrait">
+                    <div class="story-gallery-overlay">
+                        <p class="story-gallery-title">Quiet Contemplation</p>
+                    </div>
+                </div>
+                <div class="story-gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="portrait-3.jpeg" alt="Portrait">
+                    <div class="story-gallery-overlay">
+                        <p class="story-gallery-title">Inner Thoughts</p>
+                    </div>
+                </div>
+                <div class="story-gallery-item" data-aos="fade-up" data-aos-delay="300">
+                    <img src="portrait-4.jpeg" alt="Portrait">
+                    <div class="story-gallery-overlay">
+                        <p class="story-gallery-title">Glimpse of Hope</p>
+                    </div>
+                </div>
+                <div class="story-gallery-item" data-aos="fade-up" data-aos-delay="400">
+                    <img src="portrait-6.jpg" alt="Portrait">
+                    <div class="story-gallery-overlay">
+                        <p class="story-gallery-title">The Depth of Youth</p>
+                    </div>
+                </div>
+                <div class="story-gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="portrait-7.jpg" alt="Portrait">
+                    <div class="story-gallery-overlay">
+                        <p class="story-gallery-title">Gentle Resolve</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Conceptual Sketches -->
+    <section id="sketches" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h2 class="section-title">Conceptual <em>Sketches</em></h2>
+                <div class="accent-line center-align"></div>
+                <p class="section-subtitle">Emotions transcribed into charcoal and graphite. These pieces go beyond realism to explore surrealism, mood, and abstract human feelings.</p>
+            </div>
+
+            <div class="story-row reverse">
+                <div class="story-content" data-aos="fade-right" data-aos-duration="1200">
+                    <h3 class="story-title">The Anatomy of <em>Emotion</em></h3>
+                    <p class="story-desc">Sometimes, reality isn't enough to convey what we feel inside. These sketches blend realistic rendering with conceptual themes. The stark contrast of charcoal allows me to push the boundaries of light and dark, mirroring the turbulent nature of human emotions.</p>
+                </div>
+                <div class="story-img-wrapper" data-aos="fade-left" data-aos-duration="1200">
+                    <img src="sketch-12.jpg" alt="Emotional Sketch" class="gallery-item-trigger">
+                </div>
+            </div>
+
+            <div class="story-gallery four-col">
+                <div class="story-gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="sketch-1.jpg" alt="Sketch">
+                    <div class="story-gallery-overlay"><p class="story-gallery-title">Study 1</p></div>
+                </div>
+                <div class="story-gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="sketch-2.jpg" alt="Sketch">
+                    <div class="story-gallery-overlay"><p class="story-gallery-title">Study 2</p></div>
+                </div>
+                <div class="story-gallery-item" data-aos="fade-up" data-aos-delay="300">
+                    <img src="sketch-3.jpeg" alt="Sketch">
+                    <div class="story-gallery-overlay"><p class="story-gallery-title">Study 3</p></div>
+                </div>
+                <div class="story-gallery-item" data-aos="fade-up" data-aos-delay="400">
+                    <img src="sketch-6.jpeg" alt="Sketch">
+                    <div class="story-gallery-overlay"><p class="story-gallery-title">Study 4</p></div>
+                </div>
+                <div class="story-gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="sketch-7.jpg" alt="Sketch">
+                    <div class="story-gallery-overlay"><p class="story-gallery-title">Study 5</p></div>
+                </div>
+                <div class="story-gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="sketch-8.jpg" alt="Sketch">
+                    <div class="story-gallery-overlay"><p class="story-gallery-title">Study 6</p></div>
+                </div>
+                <div class="story-gallery-item" data-aos="fade-up" data-aos-delay="300">
+                    <img src="sketch-9.jpeg" alt="Sketch">
+                    <div class="story-gallery-overlay"><p class="story-gallery-title">Study 7</p></div>
+                </div>
+                <div class="story-gallery-item" data-aos="fade-up" data-aos-delay="400">
+                    <img src="sketch-11.jpg" alt="Sketch">
+                    <div class="story-gallery-overlay"><p class="story-gallery-title">Study 8</p></div>
+                </div>
+                <div class="story-gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="sketch-14.jpg" alt="Sketch">
+                    <div class="story-gallery-overlay"><p class="story-gallery-title">Study 9</p></div>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 40px;" data-aos="fade-up">
+                <img src="sketch-13.jpg" alt="Master Sketch" style="max-width: 600px; width: 100%; margin: 0 auto; border: 1px solid rgba(255,255,255,0.1);" class="gallery-item-trigger">
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Commissioned Memories -->
+    <section id="commissions" class="section-padding dark-bg">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h2 class="section-title">Commissioned <em>Memories</em></h2>
+                <div class="accent-line center-align"></div>
+                <p class="section-subtitle">Bringing your most cherished memories and profound visions to life. A commission is not just a drawing; it is a collaboration between your story and my pencil.</p>
+            </div>
+            
+            <div class="story-row">
+                <div class="story-img-wrapper" data-aos="fade-right" data-aos-duration="1200">
+                    <img src="commission-work-1.jpg" alt="Commission 1" class="gallery-item-trigger">
+                </div>
+                <div class="story-content" data-aos="fade-left" data-aos-duration="1200">
+                    <h3 class="story-title">Capturing <em>Bonds</em></h3>
+                    <p class="story-desc">This piece was created to immortalize a fleeting moment of deep connection. The intricate detailing in the fabric and the softness of the expression required days of careful layering. The goal of every commission is to make the subject feel alive on the paper, creating an heirloom that will last generations.</p>
+                </div>
+            </div>
+
+            <div class="story-row reverse">
+                <div class="story-content" data-aos="fade-right" data-aos-duration="1200">
+                    <h3 class="story-title">A Timeless <em>Tribute</em></h3>
+                    <p class="story-desc">Working closely with the client, we aimed to capture the quiet dignity of the subject. Using premium graphite and profound shading techniques, the final piece breathes with a life of its own, serving as a permanent tribute to a cherished loved one.</p>
+                    <a href="#contact" class="btn btn-primary"><span>Start Your Commission</span></a>
+                </div>
+                <div class="story-img-wrapper" data-aos="fade-left" data-aos-duration="1200">
+                    <img src="commission-work-2.jpg" alt="Commission 2" class="gallery-item-trigger">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Honors & Certificates -->
+    <section id="achievements" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h2 class="section-title">Honors & <em>Recognitions</em></h2>
+                <div class="accent-line center-align"></div>
+                <p class="section-subtitle">A testament to dedication and artistic excellence. Browse the official certificates and awards recognizing my artistic journey.</p>
+            </div>
+            
+            <div class="cert-pdf-grid">
+                <!-- Cert 1 -->
+                <a href="bhupen-hazarika.pdf" target="_blank" class="cert-pdf-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cert-pdf-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="cert-pdf-content">
+                        <h3>Bhupen Hazarika Award</h3>
+                        <span class="view-cert-text">View Certificate <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Cert 2 -->
+                <a href="bhupen-hazarika-1.pdf" target="_blank" class="cert-pdf-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cert-pdf-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <div class="cert-pdf-content">
+                        <h3>Bhupen Hazarika (Special)</h3>
+                        <span class="view-cert-text">View Certificate <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Cert 3 -->
+                <a href="bsso-ngo.pdf" target="_blank" class="cert-pdf-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cert-pdf-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="cert-pdf-content">
+                        <h3>BSSO NGO Recognition</h3>
+                        <span class="view-cert-text">View Certificate <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Cert 4 -->
+                <a href="lachit-diwas.pdf" target="_blank" class="cert-pdf-card glass-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="cert-pdf-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="cert-pdf-content">
+                        <h3>Lachit Diwas Award</h3>
+                        <span class="view-cert-text">View Certificate <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Cert 5 -->
+                <a href="pratima-barua-pandey.pdf" target="_blank" class="cert-pdf-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cert-pdf-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="cert-pdf-content">
+                        <h3>Pratima Barua Pandey</h3>
+                        <span class="view-cert-text">View Certificate <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Cert 6 -->
+                <a href="republic-day.pdf" target="_blank" class="cert-pdf-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cert-pdf-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="cert-pdf-content">
+                        <h3>Republic Day Honor</h3>
+                        <span class="view-cert-text">View Certificate <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Cert 7 -->
+                <a href="sankar-dev.pdf" target="_blank" class="cert-pdf-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cert-pdf-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="cert-pdf-content">
+                        <h3>Sankar Dev Recognition</h3>
+                        <span class="view-cert-text">View Certificate <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h2 class="section-title">Get in <em>Touch</em></h2>
+                <div class="accent-line center-align"></div>
+                <p class="section-subtitle">Interested in a commission, exhibition, or purchasing a piece? Let's connect and create something beautiful.</p>
+            </div>
+            <div class="contact-wrapper glass-card">
+                <div class="contact-grid">
+                    <div class="contact-info" data-aos="fade-right">
+                        <h3>Contact Information</h3>
+                        <p class="contact-lead">Fill out the form or reach out directly via the channels below.</p>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-item">
+                                <div class="icon-circle"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p><a href="mailto:nabajitsahaart@gmail.com">nabajitsahaart@gmail.com</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="icon-circle"><i class="fas fa-phone"></i></div>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p><a href="tel:+918812959727">+91 88129 59727</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="icon-circle"><i class="fab fa-instagram"></i></div>
+                                <div>
+                                    <h4>Instagram</h4>
+                                    <p><a href="https://instagram.com/nabajitsaha_art" target="_blank">@nabajitsaha_art</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container" data-aos="fade-left">
+                        <!-- Instructions: Setup EmailJS (emailjs.com). Ensure fields match your EmailJS template variables. -->
+                        <form class="contact-form" id="contactForm">
+                            <div class="input-row">
+                                <div class="form-group">
+                                    <input type="text" id="name" name="name" required>
+                                    <label for="name">Your Name</label>
+                                    <div class="input-line"></div>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="email" name="email" required>
+                                    <label for="email">Your Email</label>
+                                    <div class="input-line"></div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <select id="subject" name="subject" required>
+                                    <option value="" disabled selected>Select a Subject</option>
+                                    <option value="commission">Commission Inquiry</option>
+                                    <option value="purchase">Artwork Purchase</option>
+                                    <option value="collab">Collaboration/Exhibition</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <div class="input-line"></div>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" rows="4" required></textarea>
+                                <label for="message">Your Message</label>
+                                <div class="input-line"></div>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn"><span>Send Message <i class="fas fa-paper-plane"></i></span></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <a href="#home" class="footer-logo">NS<span class="dot">.</span></a>
+            <p class="footer-tagline">Capturing emotions through pencil & charcoal</p>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; <span id="year"></span> Nabajit Saha. All rights reserved.</p>
+                <p class="design-credit">Designed with passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-backdrop"></div>
+        <div class="lightbox-loader"><i class="fas fa-circle-notch fa-spin"></i></div>
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-content-wrapper">
+            <img class="lightbox-img" id="lightbox-img" src="" alt="Full Screen Art">
+            <div class="lightbox-caption">
+                <h3 id="lightbox-title"></h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            // Initialized with EmailJS Public Key
+            emailjs.init("2j8X0MvCuB6ixmCfw");
+        })();
+    </script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
